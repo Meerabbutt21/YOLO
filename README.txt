@@ -1,4 +1,4 @@
-AI 375 | Assignment 2 | YOUR NAME | YOUR REGISTRATION NUMBER
+CV A3 | Assignment 2 | MEERAB BUTT | F326
 Research question: Does fine-tuning YOLOv8n improve small-object detection?
 Dataset: VisDrone2019-DET, https://github.com/VisDrone/VisDrone-Dataset
 Archives: https://github.com/ultralytics/assets/releases/download/v0.0.0/
